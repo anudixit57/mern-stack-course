@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color: black; color: white;">
+    <h1>This is our second page</h1>
+    <header>   
+<ul>
+    <li><a href="index.html">homepage</a></li>
+    <li><a href="Day02.html">second page</a></li>
+    <li><a href="Day03.html">Third page</a></li>
+    <li><a href="Day04.html">fourth page</a></li>
+    <li><a href="Day05.html">Fifth page</a></li>
+    <li><a href="Day06.html">Sixth page</a></li>
+</ul> 
+</header>
+<main>
+    <h2>HTML(Hyper Text Markup Language):</h2>
+    <!--<img src="https://i.ytimg.com/vi/ftX8A85chOw/maxresdefault.jpg" height="100px" width="200px">-->
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3t2Ddn7eoZkO4R-HEYKU7d2T5fahbZKnUDQ&s" width="500px">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcm0WP5aiw1kFW_-wya5A7iQwKk_UFP8dPBA&s" height="140px" width="100px">
+    <p>It Stands for Hyper Text Markup Language.It is the standard language used to create and structure the content of a webpage.</p>
+    <ul>
+        <li>HyperText:This refers to the ability to create links that connect web pages to one another, making the web a connected "web" of information.</li>
+        <li>Markup Language:This means you use "tags" to surround your content, giving that content meaning and structure. You are "marking up" a plain text document.</li>
+    </ul>
+    <h4 style="background-color: pink; color: black; height: 20px; width:160px;">First Website:</h4>
+    <a href="https://info.cern.ch/hypertext/WWW/TheProject.html">Visit first website:</a>
+    <hr>
+    <h2 style="background-color:blueviolet; height: 25px; width:240px;">The Heading tag</h2>
+    <p>Headings are tags used to define titles and subtitles on your page.</p>
+    <h4 style="background-color: pink; color: black; height: 20px; width:160px;">Types of Heading tags</h4>
+    <img src="Screenshot 2025-09-15 170654.png" height="300px" width="650px">
+    <ul>
+        <li>Heading1:The most important heading,typically used only once per page for the main title.</li>
+        <li>Heading2:A major Section heading.</li>
+        <li>Headind3:A sub-Section heading</li>
+        <li>...and so on,down to heading6:,the least important heading.</li>
+    </ul>
+    <p>Heading tags do not depend on font size.They are important for meaning,structure,and accessibility,not just looks.</p>
+    <hr>
+
+    <h2 style="background-color: blueviolet; height: 25px; width:240px;">The Paragraph tag</h2>
+    <p>It's for grouping sentences and blocks of text together.</p>
+    <p>a paragraph element, separating it from other content. You should not use multiple line breaks; you should use multiple paragraph tags.</p>
+    <img src="Screenshot 2025-09-15 172840.png" height="50px" width="600px">
+    <hr>
+
+    <h2 style="background-color: blueviolet; height: 25px; width:260px;">HTML Horizontal Rules</h2>
+    <p>The horizontal tag defines a thematic break in an HTML page, and is most often displayed as a horizontal rule.</p>
+    <p>The horizontal element is used to separate content (or define a change) in an HTML page:</p>
+    <img src="Screenshot 2025-09-15 230319.png">
+    <hr>
+
+    <h2 style="background-color: blueviolet; height: 25px; width:240px;">The Line Break Tag:</h2>
+    <p>This tag tells the browser, "Stop writing on this line and immediately start on the next one." It's like hitting the Enter key once in a poem or an address.</p>
+    <p>Purpose:Creates a single line break.</p>
+    <img src="Screenshot 2025-09-16 002457.png">
+    <hr>
+
+    <h2 style="background-color: blueviolet; height: 25px; width:240px;">List Elements</h2>
+    <img src="Screenshot 2025-09-16 003217.png" height="400px" width="650">
+    <h4 style="background-color: pink; color: black; height: 25px; width:200px;">Types of Lists</h4>
+    <p>The Purpose:To group related items together in a list format.Example(Nesting in action):</p>
+    <p>The list elements are nested as children inside the unordered list parent.</p>
+    <ul>
+        <li>Unordered list:It creates a bulleted list.</li>
+        <li>Ordered list:It creates a numbered list.</li>
+        <li>list item:Each item in either type of list must be wrapped in an list tag.</li>
+
+    </ul>
+    <hr>
+
+    <h2 style="background-color: blueviolet; height: 25px; width:220px;">The Anchor Tag</h2>
+    <p>The Anchor tag is what makes the web "hypertext." It is used to create a hyperlink to another webpage, a file, or a location within the same page.</p>
+    <p>The Purpose:To make text (or an image) clickable, allowing users to navigate. It requires an attribute called href (hypertext reference) to specify the destination URL.</p>
+    <h4 style="background-color: pink; color: black; height: 20px; width:160px;">HTML Links-The target Attribute:</h4>
+    <p>The target attribute specifies where to open the linked document.</p>
+    <p>The target attribute can have one of the following values:</p>
+    <ul>
+        <li>_self-Default.Opens the document in the same window/tab as it was clicked.</li>
+        <li>_blank-Opens the document in a new window or tab.</li>
+    </ul>
+    <hr>
+
+    <h2 style="background-color: blueviolet; height: 25px; width:160px;">The Image tag</h2>
+    <p>The Image tag is a self-closing tag used to embed an image onto your page.</p>
+    <p>The Purpose:To display a visual image. It requires two main attributes:</p>
+    <img src="Screenshot 2025-09-16 003922.png">
+    <ul>
+        <li>src(source): The path or URL to the image file. This is mandatory.</li>
+        <li>- alt(alternative text): A description of the image. This is vital for accessibility (screen readers for the visually impaired will read this out) and for when the image fails to load.</li>
+    </ul>
+
+
+    
+
+
+
+
+</main>
+</body>
+</html>

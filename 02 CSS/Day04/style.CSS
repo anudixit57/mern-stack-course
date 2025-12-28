@@ -1,0 +1,45 @@
+.container{
+    background-color: antiquewhite;
+    display: flex;
+    height: 500px;
+    flex-direction: row ;
+    justify-content:center ;
+    align-items: center;
+    /*flex-wrap: wrap;*/
+    gap:5px;
+}
+
+/* justify content: main axis ke around kaam karta hai
+main axis decide kun karega,aapka flex direction */
+/* align items work around cross axis */
+
+.box{
+    height: 100px;
+    width: 200px;
+    margin: 5px;
+}
+
+.first{
+    background-color: pink;
+    /*border-radius: 50%;*/
+    /*flex-grow: 1;*/
+}
+
+.second{
+    background-color: green;
+    /*flex-grow: 2;*/
+    flex-shrink: 4;
+    /*flex-basis: 300px;*/
+}
+
+.third{
+    background-color: red;
+    /*flex-grow: 3;*/
+    align-self: flex-start;
+}
+
+.fourth{
+    background-color: aqua;
+    /*flex-grow: 4;*/
+   /* align-self: flex-start;*/
+}

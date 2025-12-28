@@ -1,0 +1,143 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    height: 100vh;
+    background-color: black;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+.sun{
+    height: 400px;
+    width: 400px;
+    background-color: red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: traslate(-50%,-50%);
+    animation: moving;
+    animation-duration: 3s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    border-radius: 50%;
+
+
+}
+
+@keyframes moving {
+   /*from{
+    transform: rotate(0deg) translateX(200px) rotate(0deg);
+
+   }
+   to{
+    transform: rotate(360deg) translate(200px) rotate(-360deg);
+
+   } */
+    from{
+        transform: rotate(0deg)
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+
+.Mercury{
+    height: 30px;
+    width: 30px;
+    background-color: yellow;
+    transform: translateX(100px);
+    border-radius: 50%;
+
+
+}
+
+.Venus{
+    height: 30px;
+    width: 30px;
+    background-color: orange;
+    transform: translateX(100px);
+    border-radius: 50%;
+    animation: moving;
+    animation-duration: 1s;
+
+
+
+}
+
+.Earth{
+    height: 30px;
+    width: 30px;
+    background-color: rgb(13, 13, 234);
+    transform: translateX(100px);
+    border-radius: 50%;
+    animation: moving;
+    animation-duration: 2s;
+     
+
+
+}
+
+.Mars{
+    height: 30px;
+    width: 30px;
+    background-color: red;
+    transform: translateX(100px);
+    border-radius: 50%;
+    
+
+
+}
+
+.Jupiter{
+    height: 30px;
+    width: 30px;
+    background-color: rgb(141, 141, 109);
+    transform: translateX(100px);
+    border-radius: 50%;
+    
+
+
+}
+
+.saturn{
+    height: 30px;
+    width: 30px;
+    background-color: rgba(122, 84, 33, 0.875);
+    transform: translateX(100px);
+    border-radius: 50%;
+
+
+}
+
+.Uranus{
+    height: 30px;
+    width: 30px;
+    background-color: rgb(65, 65, 188);
+    transform: translateX(100px);
+    border-radius: 50%;
+    
+
+
+}
+
+.Neptune{
+    height: 30px;
+    width: 30px;
+    background-color: blue;
+    transform: translateX(100px);
+    border-radius: 50%;
+    
+
+
+}

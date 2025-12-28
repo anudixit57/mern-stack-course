@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color: black; color: white;">
+    <h1>This is our home page</h1>
+    <header>   
+<ul>
+    <li><a href="index.html">first page</a></li>
+    <li><a href="Day02.html">second page</a></li>
+    <li><a href="Day03.html">Third page</a></li>
+    <li><a href="Day04.html">fourth page</a></li>
+    <li><a href="Day05.html">Fifth page</a></li>
+    <li><a href="Day06.html">Sixth page</a></li>
+</ul> 
+</header>
+<main>
+    <h2 style="background-color: blueviolet;">HOW Does Internet Work</h2>
+    <h3 style="background-color: rgb(180, 119, 45); color: black;">Principle 1:The need to share Information</h3>
+    <p>The most fundamental truth is that we have information on one computer (Computer A) and we want it to be on another computer (Computer B). These computers are not in the same room.</p>
+    <p>How do we solve this? The simplest, most primitive way is to physically carry the information (e.g., on a USB stick). This works, but it's slow and doesn't scale. We need a direct, electronic connection.</p>
+    <p>So, we run a cable (like an ethernet cable or a fiber optic line) between Computer A and Computer B. We can now send electrical signals or pulses of light down this cable. We can agree on a simple code: a high-voltage signal means "1," and a low-voltage signal means "0."</p>
+    <p>We have just created the most basic form of a network: a direct link. We can now send bits (1s and 0s) between two computers.</p>
+
+    <h3 style="background-color: rgb(180, 119, 45); color: black;">Principle 2:The Problem of scale</h3>
+    <p>This works for two computers. But what if we have three computers (A, B, and C) and they all need to talk to each other? We would need a cable from A to B, from B to C, and from A to C. For four computers, we'd need six cables. For 100 computers, we'd need 4,950 cables.</p>
+    <p>This is a failure of scale. Connecting every machine to every other machine directly is physically impossible.</p>
+    <p>The logical solution is to have a central device. Every computer connects to this one central point (let's call it a Switch). When Computer A wants to talk to Computer C, it sends the message to the switch, and the switch forwards it only to Computer C.</p>
+    <p>We have just invented a Local Network. A group of computers in close proximity (like an office or a home) can now communicate efficiently.</p>
+
+    <h3 style="background-color:  rgb(180, 119, 45); color: black;">Principle 3:The Problem of Connecting Networks</h3>
+    <p>Now, our office has a local network. Another office across town also has its own local network. How does a computer on our network talk to a computer on their network?</p>
+    <p>We face the same scaling problem. We can't run a wire from every computer in our office to every computer in theirs.</p>
+    <p>The logical solution is to connect the networks themselves. We need a special, dedicated computer that is connected to our network and also connected to their network. Its only job is to pass messages, or "route" traffic, from one network to the other. Let's call this device a Router.</p>
+    <p>Now, if we want to connect to a third network, we just connect our router to their router. Suddenly, we can build a massive, sprawling web by connecting networks to other networks.</p>
+    <p>This is the fundamental truth of the Internet. The Internet is a "network of networks."It is not one giant cloud; it is millions of private and public local networks all connected by these special routing devices.</p>
+    
+    <h3 style="background-color:  rgb(180, 119, 45); color: black;">Principle 4:The Problem of Finding Anyone(Addressing)</h3>
+    <p>We have built a global web of interconnected networks. If I'm on my computer in my office, how do I send a message to a specific server in another country? There are millions of computers. I need a unique address for every single device.</p>
+    <p>This gives rise to the need for a universal addressing system. Just like the postal service needs a unique street address for every house in the world, our network of networks needs a unique address for every connected device.</p>
+    <p>his is the reason the IP Address (Internet Protocol Address)exists. It's a unique label (e.g.,142.250.184.142) assigned to each device. When a router sees a message, it looks at the destination IP address and says, "Based on this address, I don't need to send it to the network on my left; I need to send it to the network on my right to get it one step closer to its final destination." Routers don't know the full path; they just know the next best "hop" to send the message on.</p>
+
+    <h3 style="background-color:  rgb(180, 119, 45); color: black;">Principle 5:The Problem of Reliability and fairness</h3>
+    <p>If I want to send a large file, like a 1-hour video, it is a huge stream of data. If I try to send it all at once:</p>
+
+    <ul>
+        <li>I would completely monopolize the connection, and no one else could send anything until my video was done.</li>
+        <li>If even a single bit of information gets corrupted during the transfer, the entire file is ruined, and I have to start over from the beginning.</li>
+    </ul>
+
+    <p>This is inefficient and unreliable. The logical solution is to break the large file into many thousands of small, numbered pieces. Let's call them Packets.</p>
+    <p>Each packet is like a tiny envelope.It contains:</p>
+    <ul>
+        <li>A small piece of the data(a "payload")</li>
+        <li>The destination IP address(where its going).</li>
+        <li>The senders IP address(so they can reply).</li>
+        <li>A number,so the receiving computer knows how to reassemble them in the correct order.</li>
+        <p>These packets can travel independently across the internet, sometimes even taking different routes. The receiving computer gathers all the packets, checks if any are missing (and requests them again if they are), and reassembles them in the correct order to recreate the original file.</p>
+        <p>This system of rules for addressing, breaking down, sending, and reassembling data is called a Protocol. The main one used on the internet is TCP/IP (Transmission Control Protocol / Internet Protocol).</p>
+
+    </ul>
+
+    <h3 style="background-color:  rgb(180, 119, 45); color: black;">Summary from First Principles</h3>
+    <oL>
+        <li>Problem: Share data between two computers.Solution:A direct physical link.</li>
+        <li>Problem: Connect many computers efficiently.Solution:A local network with a central switch.</li>
+        <li>Problem: Connect many networks efficiently.Solution:An internetwork connected by routers</li>
+        <li>Problem: Find a specific computer in this massive web.Solution:A universal IP Address for every device.</li>
+        <li>Problem: Send data reliably and fairly without errors.Solution:A set of rules (TCP/IP) to break data into small, addressed packets that can be reassembled</li>
+    </oL>
+
+    <h2 style="background-color: blueviolet;">IP Address</h2>
+    <p>An IPv4 (Internet Protocol version 4) address is the classic IP address format everyone is used to seeing.</p>
+    <ul>
+        <li>Structure:It's a 32-bit number. To make it readable for humans, we divide it into four 8-bit sections, and write each section as a decimal number from 0 to 255.</li>
+        <li>The Big Problem (The Why):A 32-bit number means there's a hard limit on the total number of possible addresses: 2^32, which is about 4.3 billion.</li>
+
+    </ul>
+
+    <p>When the internet was designed, 4.3 billion seemed like an infinite number. But with the explosion of laptops, phones, servers, smart watches, and even smart refrigerators, we quickly realized we would run out. This scarcity is the single most important reason we have public and private IPs.</p>
+
+    <h2 style="background-color: blueviolet;">Public IP Address</h2>
+    <p>A Public IP address is your global, unique address on the internet.</p>
+    <ul>
+        <li>Analogy:The company's main, public phone number.</li>
+        <li>Uniqueness:It must be globally unique. No two devices on the internet can have the same public IP address at the same time.</li>
+        <li>Purpose:To be reachable from anywhere in the world. This is the address that web servers, email servers, and any other public service use.</li>
+        <li>Assignment:It is assigned to you by your Internet Service Provider (ISP)(Comcast, AT&T, etc.). You don't control it; you lease it from them</li>
+        <li>Who has one?Your home router has one. The server hosting google.com has one. The server hosting Netflix has one.</li>
+    </ul>
+    <p>When you go to a site like whatismyip.com, it shows you the Public IP address of your router. From the internet's perspective, your entire home network looks like a single device with that one public address.</p>
+
+    <h2 style="background-color: blueviolet;">Private IP Address</h2>
+    <p>A Private IP address is a local address used only within your own private network(e.g., your home Wi-Fi, your office network).</p>
+
+    <ul>
+        <li>Analogy:The employee's private, 4-digit extension number.</li>
+        <li>Uniqueness:It only needs to be unique on your local network. My laptop can have the address 192.168.1.100 on my home Wi-Fi, and your laptop can have the exact same addresson your home Wi-Fi. They don't conflict because they are in separate, private networks.</li>
+        <li>Purpose:To allow devices on the same local network to communicate with each other without needing a globally unique address for each one. Your laptop talks to your printer using private IPs. Your phone streams to your Chromecast using private IPs.</li>
+        <li>Assignment:It is assigned to your devices by your own route</li>
+        <li>Reserved Ranges:The internet authorities have reserved specific ranges of addresses just for this purpose. If you see an IP address starting with one of these, you know it's a private address:
+            <ul>
+                <li>10.0.0.0 to 10.255.255.255(Used by large corporations)</li>
+                <li>172.16.0.0 to 172.31.255.255(Used by medium-sized networks)</li>
+                <li>192.168.0.0 to 192.168.255.255(Most common for home networks</li>
+            </ul>
+        </li>
+
+    </ul>
+
+    <h2 style="background-color: blueviolet;">IPv6</h2>
+    <p>IPv6 (Internet Protocol version 6)is the next generation of the Internet Protocol. Its primary purpose was to solve the address exhaustion problem of IPv4.</p>
+    <p>The fundamental difference is the size of the address:</p>
+    <ul>
+        <li>IPv4: Uses a 32-bit address, giving us ~4.3 billion unique addresses.</li>
+        <li>IPv6: Uses a 128-bit address.</li>
+    </ul>
+
+    <p>The difference between 32-bit and 128-bit is not 4x. It's an exponential leap that is difficult to comprehend.</p>
+    <p>The number of possible IPv6 addresses is 2^128, which is roughly:
+
+**340,000,000,000,000,000,000,000,000,000,000,000,000**
+
+(340 undecillion)</p>
+
+<h4>What Does an IPv6 Address Look Like?</h4>
+<p>Because it's so long, the format is different. It uses hexadecimal (numbers 0-9 and letters a-f) instead of just decimal numbers.</p>
+
+<h2 style="background-color: blueviolet;">MAC Address:</h2>
+<p>A MAC (Media Access Control) Address is a unique, permanent serial number burned into every network-capable piece of hardware (your laptop's Wi-Fi card, your phone, your smart TV, the network port on your desktop).</p>
+<p>A MAC address is a 48-bit number. To make it readable for humans, it's typically written as 12 hexadecimal digits.</p>
+<p>The most common ways you'll see it displayed are:</p>
+<ol>
+    <li>1. **Colon-Separated (Most Common):**
+    
+    3C:22:FB:A3:B4:C5</li>
+    <li>2. **Hyphen-Separated (Common on Windows):**
+    
+    3C-22-FB-A3-B4-C5</li>
+    <li>3. **Period-Separated (Used by Cisco and other network gear):**
+    
+    3c22.fba3.b4c5</li>
+    <li>4. **No Separators (Less common, seen in some software):**
+    
+    3C22FBA3B4C5</li>
+</ol>
+
+<h4>How to Find MAC Address</h4>
+
+<h4>Windows</h4>
+<ol>
+    <li>Open command Prompt:
+        <ul>
+            <li>Click the start Menu.</li>
+            <li>Type cmd and press Enter.</li>
+            <li>(Alternatively,press win + R,type cmd,and press Enter).)</li>
+        </ul>
+    </li>
+    <li>Run the command:</li>
+    <li>In the black window that appears,type the following command and press Enter:</li>
+</ol>
+
+<h2 style="background-color: blueviolet;">How to find MAC Address</h2>
+
+<h4>Windows</h4>
+<ol>
+    <li>Open command prompt:
+        <ul>
+            <li>click the start Menu</li>
+            <li>Type cmd and press Enter.</li>
+            <li>(Alternatively,press win + R,type cmd,and press Enter).</li>
+        </ul>
+    
+    </li>
+    <li>Run the command:</li>
+    <li>In the black window that appears,type the following command and press Enter:</li>
+</ol>
+
+<h4>MACOS</h4>
+<ol>
+    <li>Open terminal:
+        <Li>Open spotlight search(press cmd + space)</Li>
+        <Li>Type Terminal and press Enter.</Li>
+    </li>
+    <li>Run the command:</li>
+</ol>
+
+<h2 style="background-color: blueviolet;">Port Number</h2>
+<p>Port numbers are numerical identifiers (0-65535) in computer networking that identify specific applications or services on a device.They work with IP addresses to direct network traffic to the correct service on a machine, with common ports assigned to standard applications like HTTP (port 80) and HTTPS (port 443).</p>
+<p>A port number is a 16-bit unsigned integer.
+    <ul>
+        <li>16-bit:This means the number is stored using 16 binary digits (1s and 0s).</li>
+        <li>Unsigned:This means it cannot be negative. The values are all positive.</li>
+    </ul>
+</p>
+
+<h2 style="background-color: blueviolet;">The Practical Format:The Three categories</h2>
+<p>To prevent chaos, the internet authorities (IANA) have divided the 65,536 available ports into three categories. This is the most practical format for you as a developer to understand.</p>
+<h4>1.Well-Known Ports(Range:0-1023)</h4>
+<p>These are the VIPs of the port world. They are reserved for the most common, fundamental, and standardized internet services.</p>
+<ul>
+    <li>Controlled by:Strictly managed by IANA</li>
+    <li>Privileges:On most operating systems (like Linux and macOS), you need administrator (root or sudo) privileges to run a program that listens on these ports. This is a security measure to prevent rogue applications from impersonating standard services.</li>
+    <li>Key Examples for a developer
+        <ul>
+            <li>21: FTP (File Transfer Protocol)</li>
+            <li>22: SSH (Secure Shell) - How you will log into your servers.</li>
+            <li>25: SMTP (Simple Mail Transfer Protocol) - For sending email.</li>
+            <li>53: DNS (Domain Name System)</li>
+            <li>80: HTTP(HyperText Transfer Protocol) - The standard for unencrypted web traffic.</li>
+            <li>443:HTTPS(HTTP Secure) - The standard for encrypted web traffic.</li>
+        </ul>
+    </li>
+</ul>
+
+<h3 style="background-color:  rgb(180, 119, 45); color: black;">2.Registered Ports (Range: 1024 - 49151)</h3>
+<p>These ports are for specific applications or services that are not as universal as the "well-known" ones. Companies and developers can register a port for their software to avoid conflicts with other applications.</p>
+
+<h2 style="background-color: blueviolet;">3. Dynamic / Private / Ephemeral Ports (Range: 49152 - 65535)</h2>
+<p>These ports are not meant for public-facing servers. Their job is completely different.</p>
+<ul>
+    <li>Controlled By:No one. They are for temporary, private use</li>
+    <li>Purpose:When your web browser (the client) makes a request to a server (e.g., to google.com on port 443), your computer's operating system needs to assign a temporary source port for its side of the conversation. It grabs a random, unused port from this high-numbered range for the duration of that single connection.</li>
+    <li>- **Key Takeaway:You never configure your server applications to listen on these ports. They are used automatically by the client side of a connection.</li>
+    
+</ul>
+
+<h2 style="background-color: blueviolet;">DNS(DOMAIN NAME SYSTEM)</h2>
+<p>DNS is the global, distributed system that translates the human-friendly domain names into the computer-friendly IP addresses. Without it, you'd have to memorize hundreds of IP addresses to browse the web.</p>
+
+<h4>Step 1: Checking the Local Cache (Do I already know this?)</h4>
+<h4>Step 2: The Recursive Resolver (Asking for Help)</h4>
+<h4>Step 3: The Hierarchical Search (The Global Phonebook)</h4>
+<h4>Step 4: The Journey Back</h4>
+<h4>Step 5: The Final Connection</h4>
+    <h3>This is our selling website</h3>
+</main>
+<footer>
+    <p>copyright &copy;all rights are reserved</p>
+</footer>
+</body>
+</html>

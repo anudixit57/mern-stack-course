@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>University Registration form</h1>
+    <p>please fill out the form below to register</p>
+    <hr>
+
+    <form>
+        <h2>personal details</h2>
+        <label for="name">First name:</label>
+        <input type="text" name="name" id="name" placeholder="e.g:Arjun" required>
+        <br><br>
+
+        <label for="title">Last name:</label>
+        <input type="text" name="title" id="title" placeholder="e.g:singh">
+        <br><br>
+
+        <label for="dob">DOB:</label>
+        <input type="date" name="dob" id="dob">
+        <br><br>
+
+        <h3>Gender</h3>
+
+        <label>male</label>
+        <input type="radio" name="gender" id="male" value="male">
+
+        <label>female</label>
+        <input type="radio" name="gender" id="female" value="female">
+
+        <label>other</label>
+        <input type="radio" name="gender" id="other" value="other">
+        <br><br>
+
+        <h3>upload your photo</h3>
+
+        <input type="file" name="file">
+
+        <hr>
+
+        <h2>Contact Information</h2>
+
+        <label for="email">Email Address:</label>
+        <input type="email" name="email" id="email">
+        <br><br>
+
+        <label for="phone">phone Number</label>
+        <input type="tel" name="phone" id="phone">
+        <br><br>
+
+        <label for="Address">Mailing Address</label>
+        <br><br>
+        <textarea name="Address" id="Address" rows="10" cols="30"></textarea>
+        <hr>
+
+        <h2>Academic Information</h2>
+
+        <label for="course">Select your course</label>
+        <select name="course" id="course">
+            <option value="CSE">CSE</option>
+            <option value="ME">ME</option>
+            <option value="CE">CE</option>
+            </select>
+            <br><br>
+
+            <h3>Extracurricular Activities</h3>
+            
+            <label for="sports">Sports</label>
+            <input type="checkbox" name="interest" id="sports" value="sports">
+
+            <label for="Music">Music</label>
+            <input type="checkbox" name="interest" id="Music" value="Music">
+
+            <label for="Technology">Technology</label>
+            <input type="checkbox" name="interest" id="Technology" value="Technology">
+
+            <label for="volunterring">volunterring</label>
+            <input type="checkbox" name="interest" id="voluntering" value="voluntering">
+            <br><br>
+
+            <h2>Create your Account</h2>
+
+            <label for="pass">password</label>
+            <input type="password" name="password" id="pass" value="pass">
+            <br><br>
+
+            <label for="secu">security answer</label>
+            <input type="text" name="security" id="secu">
+            <hr>
+
+            <button type="submit">Register</button>
+            <button type="reset">clear form</button>
+        
+    </form>
+</body>
+</html>
+http://127.0.0.1:5500/Alpha/form/first.html?name=Arjun&name=sharma&dob=1947-06-04&gender=female&file=&email=jiya%40123gamil.com&phone=9123445556&Address=xyz&course=CSE&interest=sports&password=9876&security=9876
+http://127.0.0.1:5500/Alpha/form/first.html?name=Arjun&title=sharma&dob=1947-08-09&gender=male&file=&email=jiya%40123gamil.com&phone=9123445556&Address=xyz&course=CSE&interest=sports&password=pass&security=9876

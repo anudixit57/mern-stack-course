@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>This is our fifth page</h1>
+    <header>   
+<ul>
+    <li><a href="index.html">homepage</a></li>
+    <li><a href="Day02.html">second page</a></li>
+    <li><a href="Day03.html">Third page</a></li>
+    <li><a href="Day04.html">fourth page</a></li>
+    <li><a href="Day05.html">Fifth page</a></li>
+    <li><a href="Day06.html">Sixth page</a></li>
+</ul> 
+</header>
+<h2>Forms in HTML</h2>
+<p>A form is an HTML element used to collect input from users and send it to a server for processing(like login,signup,search,etc).</p>
+<img src="Screenshot 2025-09-18 132548.png" height="450px" width="600px">
+
+<h3>The Form tag element</h3>
+<p>The HTML form tag element is used to create an HTML form for user input.</p>
+<p>The form tag element is a container for different types of input elements, such as: text fields, checkboxes, radio buttons, submit buttons, etc.</p>
+
+<h3>The input tag element</h3>
+<p>The HTML input tag element is the most used form element.</p>
+<p>An input tag element can be displayed in many ways,depending on type attribute.</p>
+<table border="1">
+    <tr>
+        <th>Type</th>
+        <th>description</th>
+    </tr>
+
+    <tr>
+        <td>input type="text"</td>
+        <td>Displays a single-line text input field</td>
+    </tr>
+
+    <tr>
+        <td>input type="radio"</td>
+        <td>Displays a radio button(for selecting one of many choices)</td>
+    </tr>
+
+    <tr>
+        <td>input type="checkbox"</td>
+        <td>Displays a checkbox(for selecting Zero or more of many choices)</td>
+    </tr>
+
+    <tr>
+        <td>input type="submit"</td>
+        <td>Displays a submit button(for submitting the form)</td>
+    </tr>
+
+    <tr>
+        <td>input type="button"</td>
+        <td>Displays a clickable button</td>
+    </tr>
+</table>
+
+<h3>Text Fields</h3>
+<p>The input type="text" defines a single-line input field for text input.</p>
+<img src="Screenshot 2025-09-18 124020.png" height="300px" width="500px">
+
+<h3>The label tag Element</h3>
+<p>The label tag defines a label for many form elements.</p>
+<p>The label tag element is useful for screen-reader users, because the screen-reader will read out loud the label when the user focuses on the input element.</p>
+<p>The label tag element also helps users who have difficulty clicking on very small regions (such as radio buttons or checkboxes) - because when the user clicks the text within the <label> element, it toggles the radio button/checkbox.</p>
+<p>The for attribute of the label tag should be equal to the id attribute of the input element to bind them together.</p>
+<img src="Screenshot 2025-09-18 124309.png" height="200px">
+
+<h3>Radio Buttons</h3>
+<p>The input type="radio" defines a radio button.</p>
+<p>Radio buttons let a user select ONE of a limited number of choices</p>
+<img src="Screenshot 2025-09-18 125821.png" height="300px" width="400px">
+
+
+<h3>Checkboxes</h3>
+<p>The input type="checkbox" defines a checkbox.</p>
+<p>Checkboxes let a user select ZERO or MORE options of a limited number of choices</p>
+<img src="Screenshot 2025-09-18 130320.png" height="350px" width="500px">
+
+<h3>The Submit Buttton</h3>
+<p>The input type="submit" defines a button for submitting the form data to a form-handler.</p>
+<p>The input type="submit"  defines a button for submitting the form data to a form-handler.</p>
+<p>The form-handler is specified in the forms action attribute.</p>
+<img src="Screenshot 2025-09-18 125201.png" height="300px" width="500px">
+
+
+<h3>The Name Attribute for input tag</h3>
+<p>Notice that each input field must have a name attribute to be submitted.</p>
+<p>If the name attribute is submitted,the value of the input field will not be sent at all.</p>
+<img src="Screenshot 2025-09-18 124309.png" width="600px">
+
+<h3>The Need for Many options-The Dropdown</h3>
+<p>The Problem:Radio buttons are good for 3-4 options, but what if you need the user to select one option from a very long list, like their country? A list of 200 radio buttons would make the page incredibly long and difficult to use.</p>
+<p>The Solution:A dropdown menu. It compactly hides all the options until the user clicks on it. This is created with the select tag, which contains multiple option tags.</p>
+<img src="Screenshot 2025-09-18 132036.png" height="300px" width="600px">
+
+<h3>More Specialized Inputs (HTML5 Power-ups)</h3>
+<p>HTML5 introduced many new type attributes for input to make forms smarter and more user-friendly.</p>
+<h4>type="password"</h4>
+<p>The Problem:We need a text field for sensitive information that shouldn't be visible on the screen as the user types.</p>
+<p>The Solution:input type="password". It masks the input with dots or asterisks.</p>
+<img src="Screenshot 2025-09-18 132239.png" height="200px" width="600px">
+<h4>type="date"</h4>
+<p>The Problem:Asking users to type a date in a specific format (e.g., MM/DD/YYYY) is prone to errors.</p>
+<p>The Solution:input type="date". Most browsers will display a user-friendly calendar date picker.</p>
+<img src="Screenshot 2025-09-18 132419.png" height="200px" width="500px">
+
+
+

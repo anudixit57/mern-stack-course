@@ -1,0 +1,43 @@
+/*span{
+    color: blue;
+}*/
+
+
+/*This is called universal selector star*/
+/*  *{
+    margin: 0px;
+    padding: 0px;
+}  */ 
+h1{
+    background-color: pink;
+    /*padding: 20px;*/
+    height: 200px;
+    width: 300px;
+    /*display:inline;*/
+    /*display:block;*/
+}
+h2{
+    background-color: blueviolet;
+    /*display:inline;*/
+    height: 200px;
+    width: 300px;
+    display: inline-block;
+}
+span{
+   background-color: aqua;
+   height: 200px;
+   width: 300px;
+   /*padding:20px;
+   margin:20px;*/
+
+  /* no change because this is not applicable with top and bottom(i.e vertical) only applicable on left and right i.e in horizontal*/
+  /* margin-top: 150px;*/
+   margin-bottom: 150px;
+   /*padding-top: 150px;
+   padding-bottom:150px ;*/
+
+   /*changes */
+   padding-right:30px ;
+   padding: left 30px; ;
+   /*display:block;*/
+}

@@ -1,0 +1,122 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: white;
+}
+
+.todo-container {
+    border: none;
+    width: 350px;
+    padding: 20px;
+    border-radius: 15px;
+    background: #111;
+    box-shadow: 0 0 20px #00ffb3;
+    height: auto;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.progress {
+    background: #222;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+#progress-bar {
+    height: 18px;
+    width: 0%;
+    background: linear-gradient(90deg, #7CFF00, #00ffb3);
+    text-align: right;
+    padding-right: 5px;
+    font-size: 12px;
+}
+
+.input-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+input {
+    flex: 1;
+    padding: 8px;
+    border-radius: 6px;
+    border: none;
+}
+
+button {
+    background: #00ffb3;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.15s ease;
+    min-width: 70px;
+}
+
+button:hover{
+    background: #00e6a3;
+}
+
+button:active{
+    transform: scale(0.95);
+    box-shadow: 0 0 10px #00ffb3;
+}
+ul {
+    list-style: none;
+}
+
+li {
+    background: #1c1c1c;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+li span {
+    cursor: pointer;
+}
+
+.completed span {
+    text-decoration: line-through;
+    color: #7CFF00;
+}
+
+.delete {
+    color: red;
+    cursor: pointer;
+}
+
+.celebrate {
+    margin-top: 15px;
+    text-align: center;
+    padding: 10px;
+    background: #7CFF00;
+    color: black;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.hidden {
+    display: none;
+}

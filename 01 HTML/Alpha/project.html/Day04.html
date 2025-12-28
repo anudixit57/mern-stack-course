@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>This is our fourth page</h1>
+    <header>   
+<ul>
+    <li><a href="index.html">homepage</a></li>
+    <li><a href="Day02.html">second page</a></li>
+    <li><a href="Day03.html">Third page</a></li>
+    <li><a href="Day04.html">fourth page</a></li>
+    <li><a href="Day05.html">Fifth page</a></li>
+    <li><a href="Day06.html">Sixth page</a></li>
+</ul> 
+</header>
+<h2>File Path System</h2>
+<h3>Step 1:The First Principle(The fundamental Truth)</h3>
+<p>The most fundamental truth is this:A website is not one single file.</p>
+<p>It's a collection of different files (HTML, CSS, JavaScript, images, videos, fonts) that all need to work together. These files are organized into folders, just like documents on your computer.</p>
+
+<h3>Step 2: The Core Problem</h3>
+<p>Now we have a core problem: If your index.html file needs to display an image named logo.png, how does the HTML file tell the browser where to find logo.png?</p>
+<p>You can't just say src="logo.png" and expect it to work every time. What if the logo is in an image sfolder? What if it's on a completely different website?</p>
+<p>The browser needs an exact, unambiguous address to locate the file. file path is that address.</p>
+
+<h3>A)Relative File Paths(The Most Important For Your Projects)</h3>
+<p>A relative file path gives directions to a file starting from the location of the file you are currently in. You will use this 99% of the time for linking your own files together (images, CSS, other HTML pages).</p>
+<h4>Relative VS. Absolute Paths</h4>
+<p>There are two primary ways to write a file path, and choosing the correct one is crucial for a functioning website</p>
+<h3>Relative File Paths(For Your Project's Files)</h3>
+<p>A relative path specifies a file's location in relation to the current file. You should always use relative paths to link to files within your own website project (like CSS files, images, or other HTML pages). This ensures your links will work whether you're working on your local computer or after you've uploaded your site to a web server.</p>
+<ul>
+    <li>Same Folder:If the target file is in the same folder,just use its name.</li>
+    <li>Sub-Folder(Going Down):To link to a file in a folder below the current one,write the folder name followed by a forward slash/ and then the filename.</li>
+    <li>Parent Folder(Going up):To go up one folder level,use two dots and a slash</li>
+</ul>
+
+<h4>Absolute File path(For External Websites)</h4>
+<p>An absolute path is a full URL that points to a resource hosted on the internet. You should only use absolute paths when you are linking to a resource that is not part of your own website.</p>
+<p>When to use:Linking to another website,using a Google font,or displaying an image hosted on a different server.</p>
+
+<h3>The HTML Boilerplate:The Essential Foundation</h3>
+<p>While a browser might try to display a simple HTML file without proper structure, this is unreliable and bad practice. The HTML boilerplate is a standard template that provides the browser with critical setup information, ensuring your page is rendered correctly, is mobile-friendly, and is understood by search engines.</p>
+<ul>
+    <li>DOCTYPE html:The very first line. It tells the browser to render the page in "standards mode," ensuring consistency and preventing bugs from "quirks mode."</li>
+    <li>html lang="en":The root element of the page. The lang="en" attribute specifies the page's language as English, which is vital for accessibility (screen readers) and SEO (search engines).</li>
+    <li>head:A container for metadata (data about the page). Nothing inside the head is displayed visibly in the main browser window.</li>
+    <li>meta charset="UTF-8": Sets the character encoding to UTF-8. This is a universal standard that prevents issues where special characters (like €, ©, or accents) display as gibberish.</li>
+    <li>meta name="Viewport":The key to responsive design. It tells mobile browsers to set the page width to the device's screen width and to use an initial zoom level of 100%. Without this, your site will look like a tiny, zoomed-out desktop page on a phone</li>
+    <li>title tag: Sets the text that appears in the browser tab, in bookmarks, and in search engine results. </li>
+    <li>body tag:The container for all visible content on the page, such as headings, paragraphs, images, and links.</li>
+
+</ul>
+
+<h3>Structuring Web pages </h3>
+<p>To build complex layouts and multi-page websites, you need to group and identify different parts of your content. HTML provides both generic and semantic elements for this purpose.generic Containers: div and span</p>
+<p>div (Division): The most fundamental block-level container. A div is a generic box used to group larger sections of content, like a sidebar, a user profile card, or the main content area. You can then style this entire box with CSS.></p>
+<p>span tag:A generic inline container. A span is used to wrap a small piece of content within a line of text, such as a single word or icon, without creating a line break. This allows you to style that small piece differently (e.g., making one word red).</p>
+<h3>Identifying Elements: class and id Attributes</h3>
+<p>To target your containers with CSS or JavaScript, you use id and class attributes.</p>
+<p>id: A unique identifier. An id can only be used once per page. It's for identifying a single, specific element, like the main navigation menu (nav id="main-nav").</p>
+<p>class: A reusable classifier. A class can be applied to multiple elements to group them into a category. This is perfect for styling all elements of the same type, like multiple buttons or product cards (div class="product-card").</p>
+<p>Semantic HTML: More Meaningful Containers
+while div works, modern HTML encourages using semantic tags that describe the meaning of their content. This improves accessibility and SEO.</p>
+<p>header tag:Defines the introductory content at the top of a page or section, typically containing a logo, site title, and navigation.</p>
+<p>main tag:Represents the dominant, unique content of the page. There should only be one main element per page.</p>
+<p>footer tag:Defines the content at the bottom of a page or section, usually containing copyright information, contact details, and related links.</p>
